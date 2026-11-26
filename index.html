@@ -52,6 +52,18 @@ font-size:40px;color:#B8A58A;font-weight:600;transition:transform .5s}
 .dt{font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);margin-top:20px}
 .scr{font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;margin-top:30px;opacity:.6}
 
+/* families */
+.fg{margin-top:34px}
+.fg h3{font-family:var(--script);font-weight:400;font-size:38px;color:var(--wine);line-height:1.3}
+.fr{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 18px;margin-top:16px}
+.fm{width:104px}
+.fm i{position:relative;display:flex;align-items:center;justify-content:center;width:96px;height:96px;margin:0 auto 8px;border-radius:50%;overflow:hidden;border:3px solid var(--blush);background:#F3E1E3;font-style:normal;font-family:var(--script);font-size:40px;color:var(--wine)}
+.fm i::before{content:attr(data-i)}
+.fm i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.fm.big{width:150px}.fm.big i{width:140px;height:140px;border-color:var(--gold)}
+.fm b{display:block;font-weight:600;font-size:18px;line-height:1.25;color:var(--wine)}
+.fm span{font-family:var(--sans);font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+
 /* family card */
 .fam{position:relative;max-width:380px;aspect-ratio:3/4;margin:26px auto 0;border:1.5px dashed var(--gold);border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;padding:30px;box-shadow:0 14px 34px rgba(110,31,46,.12)}
 .fam img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:10px}
@@ -130,6 +142,23 @@ html[lang=mr] h2,html[lang=mr] .nm{line-height:1.4}
   <div class="scr">Scroll to view the invitation</div>
 </div></section>
 
+<section>
+  <div class="wrap" style="max-width:640px">
+  <div class="eb">Meet the Families</div><h2>With Our Loved Ones</h2>
+  <!-- Add photos in this folder: groom-father.jpg groom-mother.jpg groom-brother.jpg bride-father.jpg bride-mother.jpg bride-grandmother.jpg bride-brother.jpg -->
+  <div class="fg"><h3>Groom's Family</h3><div class="fr">
+    <div class="fm big"><i data-i="A"><img src="potrait1.jpg" alt="Akash" onerror="this.remove()" loading="lazy"></i><b>Akash</b><span>Groom</span></div>
+  </div><div class="fr">
+    <div class="fm"><i data-i="S"><img src="groom-father.jpg" alt="Sadashiv" onerror="this.remove()" loading="lazy"></i><b>Sadashiv</b><span>Father</span></div><div class="fm"><i data-i="M"><img src="groom-mother.jpg" alt="Mangal" onerror="this.remove()" loading="lazy"></i><b>Mangal</b><span>Mother</span></div><div class="fm"><i data-i="A"><img src="groom-brother.jpg" alt="Dr Aditya" onerror="this.remove()" loading="lazy"></i><b>Dr Aditya</b><span>Younger Brother</span></div>
+  </div></div>
+  <div class="fg" style="margin-top:44px"><h3>Bride's Family</h3><div class="fr">
+    <div class="fm big"><i data-i="S"><img src="potrait2.jpg" alt="Sayali" onerror="this.remove()" loading="lazy"></i><b>Sayali</b><span>Bride</span></div>
+  </div><div class="fr">
+    <div class="fm"><i data-i="S"><img src="bride-father.jpg" alt="Sunil" onerror="this.remove()" loading="lazy"></i><b>Sunil</b><span>Father</span></div><div class="fm"><i data-i="S"><img src="bride-mother.jpg" alt="Sonali" onerror="this.remove()" loading="lazy"></i><b>Sonali</b><span>Mother</span></div><div class="fm"><i data-i="S"><img src="bride-grandmother.jpg" alt="Surekha" onerror="this.remove()" loading="lazy"></i><b>Surekha</b><span>Grandmother</span></div><div class="fm"><i data-i="S"><img src="bride-brother.jpg" alt="Sumit (PARA)" onerror="this.remove()" loading="lazy"></i><b>Sumit (PARA)</b><span>Younger Brother</span></div>
+  </div></div>
+  </div>
+</section>
+
 <section class="alt"><div class="wrap">
   <div class="eb">Our Families</div><h2>Family Invitation</h2>
   <p class="sm">The printed invitation from our families</p>
@@ -186,7 +215,7 @@ html[lang=mr] h2,html[lang=mr] .nm{line-height:1.4}
   else { document.getElementById('sf').style.display='none'; document.getElementById('gn2').parentNode.firstChild.textContent='Dear'; document.getElementById('gname').textContent='Dear Guest'; }
 
   /* ---- Marathi dictionary ---- */
-  var MR={"Specially for":"खास आपल्यासाठी","Tap to Reveal":"उघडण्यासाठी स्पर्श करा","Akash & Sayali":"आकाश आणि सायली","Wedding Invitation":"विवाह निमंत्रण","Dear":"प्रिय",
+  var MR={"Meet the Families":"कुटुंबीयांची ओळख","With Our Loved Ones":"आमच्या प्रियजनांसोबत","Groom's Family":"वराकडील परिवार","Bride's Family":"वधूकडील परिवार","Groom":"वर","Bride":"वधू","Father":"वडील","Mother":"आई","Grandmother":"आजी","Younger Brother":"धाकटा भाऊ","Sadashiv":"सदाशिव","Mangal":"मंगल","Dr Aditya":"डॉ. आदित्य","Sunil":"सुनील","Sonali":"सोनाली","Surekha":"सुरेखा","Sumit (PARA)":"सुमित (PARA)","Specially for":"खास आपल्यासाठी","Tap to Reveal":"उघडण्यासाठी स्पर्श करा","Akash & Sayali":"आकाश आणि सायली","Wedding Invitation":"विवाह निमंत्रण","Dear":"प्रिय",
   "With the blessings of our elders and families, we request the honour of your presence at the wedding of":"मोठ्यांच्या आणि कुटुंबीयांच्या आशीर्वादाने, आमच्या विवाहसोहळ्यास आपण उपस्थित राहून आम्हाला आशीर्वाद द्यावेत ही नम्र विनंती",
   "Akash":"आकाश","Sayali":"सायली","Sunday, 9 May 2027 · 12:30 PM":"रविवार, ९ मे २०२७ · दुपारी १२:३० वाजता",
   "Aabasaheb Niwas, Sundar Galli, Arjunwadi, Tal. Gadhinglaj, Dist. Kolhapur":"आबासाहेब निवास, सुंदर गल्ली, अर्जुनवाडी, ता. गडहिंग्लज, जि. कोल्हापूर",
